@@ -429,6 +429,7 @@ url1.equals(url2)
 2. instanceof 연산자로 입력이 올바른 타입인지 확인한다.
 3. 입력을 올바른 타입으로 형변환한다. 
 4. 입력 객체와 자기 자신의 대응되는 '핵심 '필드들이 모두 일치하는지 하나씩 검사한다.
+5. 구글에서 만든 @AutoValue을 이용해서 equals와 hashcode를 자동으로 재정의해보자 (Lombok의 @EqualsAndHashCode도 있다.)
 
 ```java
 public final class PhoneNumber {
