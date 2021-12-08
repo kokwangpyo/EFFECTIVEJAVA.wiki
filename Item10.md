@@ -9,7 +9,7 @@ Object는 객체를 만들 수 있는 **구체 클래스**지만 기본적으로
 ### 다음 중 하나에 해당한다면 equals를 재정의하지 않는 것이 최선이다.
 
 - 각 인스턴스가 본질적으로 고유하다. 예를들어, [Thread](https://stackoverflow.com/questions/26382093/questions-from-effective-java-bookjoshua-bloch)
-- 인스턴스의 '논리적 동치성(logical equality)’을 검사할 일이 없다. 예를들어, Pattern. 
+- 인스턴스의 '논리적 동치성(logical equality)’을 검사할 일은 없다. 예를들어, Pattern. 
 ```java
 public class RegexExample {
 	public static void main(String[] args)  {
