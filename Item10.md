@@ -93,7 +93,7 @@ System.out.println(member1.equals(member3));
 ```
 
 ### 반사성 reflexibility
-이 요건은 일부러 어기는 경우가 아니라면 만족시키지 못하기 더 어렵다.
+객체는 자기 자신과 같아야 함. 이 요건은 일부러 어기는 경우가 아니라면 만족시키지 못하기 더 어렵다.
 
 ### 대칭성 symmetry
 
