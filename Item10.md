@@ -53,17 +53,11 @@ x.equals(null)
 
 ```java
 // 동치 비교(equivalence) vs 동일성 비교(identity)
-Member member1 = new Member("김유철", "강남");
-Member member2 = new Member("김유철", "강남");
+Member member1 = new Member("ko", "seoul");
+Member member2 = new Member("ko", "seoul");
 
 System.out.println(member1 == member2); //false
 System.out.println(member1.equals(member2); //true
-
-//Member member1 = new Member("김유철", "강남");
-//Member member2 = member1;
-
-//System.out.println(member1 == member2); //true
-//System.out.println(member1.equals(member2)); //true
 
 ------------------------------------------------------------
 public class Member {
@@ -76,8 +70,8 @@ public class Member {
     }
 }
 ------------------------------------------------------------
-Member member1 = new Member("김유철","강남");
-Member member2 = new Member("김유철","강남");
+Member member1 = new Member("ko","seoul");
+Member member2 = new Member("ko","seoul");
 
 //1 reflexibility
 System.out.println(member1.equals(member1)); 
@@ -87,7 +81,7 @@ System.out.println(member1.equals(member2));
 System.out.println(member2.equals(member1));
 
 //3 transitivity
-Member member3 = new Member("김유철","강남");
+Member member3 = new Member("ko","seoul");
 System.out.println(member1.equals(member2));
 System.out.println(member2.equals(member3));
 System.out.println(member1.equals(member3));
